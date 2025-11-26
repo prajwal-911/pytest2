@@ -1,12 +1,10 @@
-def add(x, y):
-    return x + y
+from add2 import add
 
-if _name_ == "_main_":
-    import sys
-    if len(sys.argv) == 3:
-        num1 = int(sys.argv[1])
-        num2 = int(sys.argv[2])
-    else:
-        num1 = 15
-        num2 = 30
-    print("Sum:", add(num1, num2))
+def test_add_positive_numbers():
+    assert add(2, 3) == 5
+
+def test_add_negative_numbers():
+    assert add(-4, -6) == -10
+
+def test_add_zero():
+    assert add(0, 5) == 5
